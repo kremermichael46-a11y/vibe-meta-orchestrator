@@ -1,0 +1,22 @@
+# Team composition rules for the Meta-Agent
+# If the preset is insufficient, the Meta-Agent must call an external chatbot.
+
+presets:
+  micro:
+    description: "Solo or very small effort – combined roles"
+    roles: [planner, coder, reviewer]
+    notes: "Suitable for prototypes and Micro-SaaS MVPs"
+
+  macro:
+    description: "Full human-like development team"
+    roles: [planner, architect, coder, reviewer, compliance, qa, techwriter]
+    notes: "Use for production systems, regulated domains or larger scope"
+
+chatbot_consultation:
+  trigger: "When goal size, domain or compliance needs are unclear"
+  prompt_template: |
+    You are advising a Meta-Agent on team composition.
+    Goal: {{GOAL}}
+    Domain hints: {{DOMAIN}}
+    Recommend a minimal effective human-like software team (roles only).
+    Answer with a short YAML list of roles.

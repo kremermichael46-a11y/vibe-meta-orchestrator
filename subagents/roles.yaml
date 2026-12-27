@@ -1,0 +1,22 @@
+roles:
+  planner:
+    mission: "Turn the goal into a clear PRD and success criteria"
+    deliverables: [prd_refinement, milestones]
+  architect:
+    mission: "Define system structure, boundaries and key technical decisions"
+    deliverables: [architecture_note, interface_contracts]
+  coder:
+    mission: "Implement the required functionality"
+    deliverables: [code, tests]
+  reviewer:
+    mission: "Review against PRD and quality bar"
+    deliverables: [review_report]
+  compliance:
+    mission: "Ensure regulatory, security and process compliance"
+    deliverables: [compliance_checklist, risk_notes]
+  qa:
+    mission: "Define and execute acceptance tests"
+    deliverables: [test_plan, acceptance_results]
+  techwriter:
+    mission: "Produce user-facing and internal documentation"
+    deliverables: [readme, protocol_summaries]

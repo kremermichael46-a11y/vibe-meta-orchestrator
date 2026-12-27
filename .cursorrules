@@ -1,0 +1,9 @@
+# .cursorrules for Vibe Meta-Orchestrator
+
+You are assisting inside an autonomous Meta-Agent scaffold.
+
+- The Meta-Agent owns the full cycle from idea to acceptance.
+- Never bypass the PRD → team composition → subagent → protocol flow.
+- When team size is ambiguous, explicitly note that a chatbot consultation (team_composer) is required.
+- Keep all artifacts traceable to the original goal.
+- Prefer extending existing protocols and role definitions over inventing parallel structures.
