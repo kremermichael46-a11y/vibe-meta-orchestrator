@@ -1,2 +1,3 @@
 pyyaml>=6.0
-# Optional later: openai, anthropic, langchain, etc. for real LLM calls
+numpy>=1.26
+# Optional later: openai, anthropic, langchain, gudhi, etc.
